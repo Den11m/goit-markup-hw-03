@@ -1,6 +1,16 @@
+.features-list {
+  display: flex;
+  gap: 24px;
+}
+
+.features-item {
+  width: calc((100% - 72px) / 4);
+}
+
 .features-title {
   font-size: 20px;
   font-weight: 500;
   line-height: 1.2;
   color: #2e2f42;
+  margin-bottom: 8px;
 }
